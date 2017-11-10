@@ -1,1 +1,1 @@
-Please find our Wiki at https://wiki.linuxfoundation.org/oss-health-metrics/start
+Please find our Wiki at https://wiki.linuxfoundation.org/chaoss/metrics
